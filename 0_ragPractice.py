@@ -1,3 +1,4 @@
+#Implemented langchain text splitter, loader and open ai embeddings then stored them in the pinecone vector store
 import os
 from dotenv import load_dotenv
 from langchain_community.document_loaders import TextLoader
@@ -8,7 +9,6 @@ from langchain_pinecone import PineconeVectorStore
 load_dotenv()
 
 # loader = TextLoader("./mediumblog.txt")
-
 
 
 if __name__== "__main__":
